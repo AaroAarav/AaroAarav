@@ -4,140 +4,67 @@
 
 <div align="center">
 
-# 👋 Hey, I'm Aarav
+# Aarav
 
-### 🚀 Full-Stack Developer | 🤖 AI, ML & Generative AI Engineer
+**Software & AI Engineer** · Backend Systems · Agentic AI · Cloud-Native Infrastructure
 
-💡 Building intelligent applications at the intersection of AI, data & scalable software
-⚡ Passionate about AI Agents, Computer Vision, Generative AI & System Design
+Gurugram, India · [GitHub](https://github.com/AaroAarav) · [Email](mailto:aarav2005ggn@gmail.com)
 
 </div>
 
----
+## About
 
-## 🧑‍💻 About Me
+B.Tech Computer Science (Data Science) Hons. student at **Manipal University Jaipur** *(2023–2027, CGPA: 9.33/10)*. I engineer production backend microservices, Model Context Protocol (MCP) servers, Edge AI pipelines, and containerized cloud-native systems.
 
-🎓 **B.Tech CSE (Data Science)** @ Manipal University Jaipur *(2023–2027)*
-📊 **CGPA: 9.33 / 10**
+## Experience
 
-✨ I build end-to-end products combining **AI, Data Science & Full-Stack Development**
-🔍 Strong foundation in **DSA, Machine Learning, System Design & Backend Engineering**
-🚀 Currently exploring **Agentic AI, MCP Servers, LLM Applications & Cloud-Native Systems**
+**Software Intern — OpsTree Global** · *Noida, India · May 2026 – Jul 2026*
+- **GTM Analysis Engine:** Built the Analysis Engine microservice for a 4-service GTM Intelligence Platform with a deterministic prospect scoring engine (tech stack, hiring, funding, compliance, and growth signals) and an AI-powered rescoring pipeline combining web search with LLM reasoning.
+- **PostgreSQL SRE MCP Server:** Engineered a production-grade MCP server (`FastMCP`, `FastAPI`) exposing 25 operational tools for PostgreSQL reliability engineering, featuring hardcoded SQL execution, RBAC, audit logging, caching, and connection pooling.
+- **AI Workflow Automation:** Designed automated `n8n` workflows integrating LLMs, APIs, and enterprise services for scalable task orchestration and data processing.
 
----
+**DevOps Intern — Ericsson India** · *Noida, India · Jun 2025 – Aug 2025*
+- Operated Kubernetes and Docker environments using `kubectl` for scaling deployments, resource monitoring, and service troubleshooting.
+- Contributed to **KubeScope** (`Kubernetes`, `Docker`, `Python`) to monitor and report system and container resource metrics including CPU, RAM, and disk utilization.
 
-## 🛠️ Tech Arsenal
+## Featured Projects
 
-### 💻 Languages
+**HPE CPP: Ultralightweight Anomaly Detection**  
+`C` `Python` `Optuna` `MinGW`
+- Engineered a modular C framework benchmarking 15 anomaly detection algorithms (including Isolation Forest and Holt-Winters) across network flow and time-series data.
+- Integrated a Python/Optuna Bayesian optimization pipeline maximizing F1 scores across a 20% validation split, paired with a Python GUI tracking execution latency (ns) and peak RAM utilization.
 
-`Python` `JavaScript` `Java` `C` `SQL`
+**PostgreSQL DBA Auditor MCP**  
+`Python` `FastAPI` `PostgreSQL` `MCP` `Docker` `LLMs`
+- Built an AI-powered database auditing assistant leveraging the Model Context Protocol (MCP) to automate PostgreSQL health checks, query performance analysis, index optimization, and security audits via natural language.
+- Deployed a containerized FastAPI architecture integrating PostgreSQL with LLM agents to streamline DBA operations.
 
-### ⚛️ Frameworks & Libraries
+**Autonomous Analyst Command Center**  
+`Python` `FastAPI` `LangGraph` `Ollama` `YOLO` `Qdrant` `PostgreSQL` `Docker` `Streamlit`
+- Architected a split-edge microservice pipeline for real-time multi-modal object detection, semantic memory retrieval, and autonomous risk evaluation using local Vision LLMs.
+- Paired bare-metal OpenCV and YOLO inference with FastAPI, LangGraph, Qdrant, PostgreSQL, local Ollama vision models, CLIP embeddings, and a Streamlit telemetry dashboard.
 
-`React.js` `Node.js` `Express.js` `FastAPI`
-`PyTorch` `TensorFlow` `Scikit-learn` `Tailwind CSS`
 
-### 🤖 AI / ML & GenAI
+## Technical Skills
 
-* Large Language Models (LLMs)
-* Hugging Face Transformers
-* Stable Diffusion XL + ControlNet
-* LangChain & Agentic AI Systems
-* Computer Vision (OpenCV, YOLOv8)
+| Category | Technologies |
+| :--- | :--- |
+| **Languages** | `Python` `JavaScript` `Java` `C` `C++` `SQL` `HTML5` `CSS3` |
+| **Frameworks** | `React.js` `FastAPI` `PyTorch` `TensorFlow` `Scikit-learn` `Tailwind CSS` |
+| **AI / ML & GenAI** | `Hugging Face Transformers` `Agentic AI` `LangChain` `LangGraph` `MCP` `Stable Diffusion` `ControlNet` `Computer Vision` `Pandas` `NumPy` |
+| **Cloud & DevOps** | `Google Cloud Platform (GCP)` `Kubernetes` `Docker` `kubectl` `Git` `GitHub` |
+| **Databases** | `PostgreSQL` `MongoDB` `MySQL` `Qdrant` |
+| **Automation & Tools** | `n8n` `D3.js` `Vite` `OpenCV` `Streamlit` `RESTful APIs` `Graph Algorithms (BFS/DFS)` |
 
-### ☁️ Cloud & DevOps
+## Leadership & Certifications
 
-`Docker` `Kubernetes` `PostgreSQL` `GitHub Actions`
-`GCP` `CI/CD` `Linux` `kubectl`
-
-### 🧰 Tools & Concepts
-
-`D3.js` `Socket.IO` `REST APIs` `MCP Servers`
-`Database Design` `System Design` `Graph Algorithms (BFS/DFS)`
-
----
-
-## 💼 Experience
-
-### 💼 Software Engineering Intern @ OpsTree Global, Noida *(May 2026 – Present)*
-
-* 🚀 Building scalable cloud-native and backend engineering solutions
-* ⚙️ Working with containerized applications, Kubernetes and automation workflows
-* 🔧 Developing internal tools and infrastructure-focused solutions
-* 📈 Contributing to production-grade software systems and DevOps practices
-
-### 💼 DevOps Intern @ Ericsson India *(Jun 2025 – Aug 2025)*
-
-* 🚀 Worked with containerized applications and Kubernetes environments
-* ⚙️ Managed deployment, monitoring, scaling & troubleshooting workflows
-* 🔧 Assisted in maintaining CI/CD pipelines and infrastructure automation
-* 📈 Improved system reliability through configuration optimization and debugging
-
----
-
-## 🚀 Featured Projects
-
-### 🌐 Social Media Visualizer
-
-> Interactive platform for visualizing social media recommendation systems
-
-* ⚡ Built full-stack application with **React, Node.js, MongoDB & Socket.IO**
-* 📊 Developed **D3.js network visualizations with BFS-based traversal**
-* 🧠 Implemented multi-factor recommendation engine across social platforms
-* 🎯 Enabled real-time exploration of content propagation and user influence
-
----
-
-### 🎨 Generative AI Interior Designer
-
-> AI-powered room redesign and visualization platform
-
-* 🖼️ Leveraged **Stable Diffusion XL + ControlNet** for realistic room transformations
-* 🔍 Integrated **Depth Estimation & Canny Edge Detection** for layout preservation
-* ⚙️ Built scalable **FastAPI backend with asynchronous AI pipelines**
-* 🎯 Generated photorealistic interiors while maintaining structural consistency
-
----
-
-### 🐾 AI Animal Detection & Classification System
-
-> Intelligent wildlife analysis platform using computer vision
-
-* 🤖 Developed object detection workflows using **YOLOv8**
-* 📷 Performed wildlife detection and classification from image inputs
-* 📊 Applied machine learning techniques for animal risk assessment
-* 🚀 Built user-friendly interfaces for real-time inference and visualization
-
----
-
-## 🧠 DSA & Problem Solving
-
-* Strong in **Graphs, Trees, Hashing, Recursion & Dynamic Programming**
-* Hands-on with **BFS, DFS, Binary Search, Greedy & Sorting Algorithms**
-* Focused on **optimization, scalability & edge-case handling**
-* Applied algorithmic concepts in **visualization systems, recommendation engines & AI projects**
-
----
-
-### 📜 Certifications
-
-* Google Cloud Computing Foundations *(In Progress)*
-* NPTEL: Operating Systems, Java Programming
-* IIT Kanpur: Python for AI/ML & Data Science
-
----
-
-## 🌐 Connect With Me
-
-* 🧑‍💻 GitHub: github.com/AaroAarav
-* 📧 Email: [aarav2005ggn@gmail.com](mailto:aarav2005ggn@gmail.com)
-
----
+- **Team Lead, HPE Career Preview Program (CPP-3)** *(Feb 2026 – Jul 2026)* — Coordinated mentor and team workflows while leading integration of 15 anomaly detection algorithms into the modular C framework.
+- **Technical Secretary, IEEE WIE MUJ** *(Jun 2025 – May 2026)* — Led technical workshops and events for 200+ members and mentored juniors in software engineering best practices.
+- **PwC Launchpad Program — Salesforce (CSX) Track** *(2026)* — Completed 5 courses covering Salesforce, Generative AI, Modern Data Systems, Java Fundamentals, and Professional Soft Skills.
+- **Certifications:** Google Cloud Computing Foundations *(In Progress)* · NPTEL (Operating Systems, Programming in Java) · IIT Kanpur (Python for AI, ML & Deep Learning; Python for Data Science).
 
 <div align="center">
 
-### ⚡ *"Build. Learn. Innovate. Repeat."*
-
-🚀 Open to collaborations in AI, Generative AI, Full-Stack Development & Open Source!
+Open to Software Engineering, AI/ML, and Open-Source collaborations — [get in touch](mailto:aarav2005ggn@gmail.com).
 
 </div>
